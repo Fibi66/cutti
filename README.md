@@ -1,3 +1,5 @@
+
+
 # cutti
 
 AI-powered video editing app for **macOS**. Import your footage, click
@@ -6,7 +8,7 @@ suggestions.
 
 > **Status**
 > - **macOS** — usable. Pre-built DMGs are published to
->   [Releases](https://github.com/Fibi66/cutti/releases).
+>   [Releases](https://github.com/Fibi66/cutti/releases), with Sparkle auto-updates.
 > - **iOS** (iPhone + iPad) — **work in progress, not usable yet.** The
 >   `ios/CuttiMobile/` target builds against the simulator so the
 >   shared kit (`shared/CuttiKit/`) keeps cross-platform parity, but
